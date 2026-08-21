@@ -405,8 +405,5 @@ DEPENDENCIES
   turbo-rails
   useragent!
 
-RUBY VERSION
-   ruby 4.0.1p0
-
 BUNDLED WITH
    2.5.18
