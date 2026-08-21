@@ -34,7 +34,7 @@ gem "useragent", github: "basecamp/useragent"
 gem "front_matter_parser"
 
 group :development, :test do
-  gem "debug"
+  gem "debug", require: false
   gem "faker", require: false
   gem "brakeman", require: false
   gem "rubocop-rails-omakase", require: false
